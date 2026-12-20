@@ -286,7 +286,8 @@ class ScreenCastService : Service() {
                 Thread.sleep(20)
                 continue
             }
-            val codec = mediaCodec ?: run {
+            val codec = mediaCodec
+            if (codec == null) {
                 Thread.sleep(20)
                 continue
             }
