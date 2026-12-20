@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智屏发送端</string>
+    <string name="app_subtitle">扫码直连电视 · 1080p / 8 Mbps 低延迟投屏</string>
+    <string name="btn_scan_qr">扫码连接电视</string>
+    <string name="btn_start_cast">开始投屏</string>
+    <string name="btn_stop_cast">停止投屏</string>
+    <string name="btn_orientation_mode">方向模式：%1$s</string>
+    <string name="orient_mode_auto">自动跟随</string>
+    <string name="orient_mode_portrait">强制竖屏</string>
+    <string name="orient_mode_landscape">强制横屏</string>
+    <string name="section_manual">手动输入连接（可选）</string>
+    <string name="hint_ip">电视 IP 地址（例如 192.168.1.100）</string>
+    <string name="hint_port">端口（默认 8888）</string>
+    <string name="hint_token">6 位配对码</string>
+    <string name="status_idle">请扫描电视端二维码，或手动填写 IP 与配对码</string>
+    <string name="status_paired">已配对电视：%1$s（%2$s:%3$d）</string>
+    <string name="status_casting">正在投屏 · %1$s (%2$d×%3$d · 8Mbps)</string>
+    <string name="status_stopped">已停止投屏</string>
+    <string name="error_invalid_qr">二维码格式无效，请扫描「智屏投射 TV」上的二维码</string>
+    <string name="error_missing_fields">请先扫码或完整填写 IP、端口与配对码</string>
+    <string name="notif_channel_name">智屏投屏服务</string>
+    <string name="notif_title">正在投屏到电视 (1080p / 8Mbps)</string>
+    <string name="notif_text">点击返回应用、切换横竖屏或停止投屏</string>
+    <string name="notif_action_stop">停止投屏</string>
+    <string name="scan_prompt">对准电视屏幕上的二维码</string>
+    <string name="orient_portrait">竖屏</string>
+    <string name="orient_landscape">横屏</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智屏投射 TV</string>
+    <string name="app_subtitle">扫码直连 + DLNA 电视投屏接收端（免 Root · 1080p / 8 Mbps）</string>
+
+    <string name="status_ready">等待投屏连接</string>
+    <string name="status_playing">正在播放</string>
+    <string name="status_paused">已暂停</string>
+    <string name="status_stopped">已停止</string>
+
+    <string name="card_qr_title">扫码直连投屏（1080p 低延迟）</string>
+    <string name="card_qr_badge_ready">等待扫码</string>
+    <string name="card_qr_badge_connected">已连接</string>
+    <string name="card_qr_desc">打开手机端「智屏发送端」扫描右侧二维码，开启免 Root 局域网 1080p / 8 Mbps H.264 投屏与横竖屏防拉伸自适应去黑边。</string>
+
+    <string name="card_dlna_title">DLNA 无线投屏 (UPnP DMR)</string>
+    <string name="card_dlna_badge_active">运行中</string>
+    <string name="card_dlna_badge_off">已停止</string>
+    <string name="card_dlna_desc">同时兼容爱奇艺、腾讯视频、B站、VLC、BubbleUPnP 等局域网视频推送播放。</string>
+
+    <string name="label_device_name">设备名称：%1$s</string>
+    <string name="label_ip_address">局域网地址：%1$s</string>
+    <string name="label_qr_pair_info">端口：%1$d  ·  配对码：%2$s</string>
+    <string name="label_orientation_portrait">竖屏</string>
+    <string name="label_orientation_landscape">横屏</string>
+    <string name="label_crop_status">画面模式：%1$s</string>
+    <string name="label_black_bar_info">黑边：上 %1$d%% · 下 %2$d%% · 左 %3$d%% · 右 %4$d%%</string>
+    <string name="label_black_bar_none">黑边：无（全屏）</string>
+    <string name="label_hud_hint">按遥控器 OK 显示/隐藏菜单 · 按返回键退出</string>
+    <string name="label_stream_info">%1$s · %2$d×%3$d</string>
+
+    <string name="crop_mode_auto">自动去黑边（防拉伸）</string>
+    <string name="crop_mode_original">原始比例</string>
+    <string name="crop_mode_fill">等比铺满裁剪</string>
+
+    <string name="btn_crop_mode">模式：%1$s</string>
+    <string name="btn_refresh_qr">刷新二维码</string>
+    <string name="btn_toggle_service">重启服务</string>
+    <string name="btn_rename_device">修改设备名</string>
+    <string name="btn_demo_letterbox">演示：2.39:1 上下黑边</string>
+    <string name="btn_demo_pillarbox">演示：4:3 左右黑边</string>
+    <string name="btn_hud_play_pause">播放 / 暂停</string>
+    <string name="btn_hud_crop">切换模式</string>
+    <string name="btn_hud_stop">退出播放</string>
+
+    <string name="dialog_rename_title">修改投屏设备名称</string>
+    <string name="dialog_rename_hint">例如：客厅电视</string>
+    <string name="dialog_save">保存</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="default_device_name">智屏投射-客厅TV</string>
+
+    <string name="demo_title_letterbox">测试演示 · 2.39:1 上下黑边画面</string>
+    <string name="demo_title_pillarbox">测试演示 · 4:3 左右黑边画面</string>
+    <string name="qr_cast_title">手机扫码投屏 · %1$s</string>
+    <string name="footer_tip">提示：手机与电视需连接同一 Wi-Fi 局域网；支持 1080p/8Mbps 投屏、横竖屏等比防拉伸与实时去黑边。</string>
+</resources>
